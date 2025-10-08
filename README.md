@@ -1,0 +1,1 @@
+Solutions to problems from the MIPT C language course (C Language Practice, 2023-2024, Konstantin Vladimirov). All problem statements are taken from this course.
