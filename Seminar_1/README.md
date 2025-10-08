@@ -1,4 +1,3 @@
-#C-lang #K_Vladimirov 
 # Seminar 1.1
 ## Problem RL - рекурсия в цикл
 
